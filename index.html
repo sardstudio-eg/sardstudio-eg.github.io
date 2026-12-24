@@ -1,263 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Shaaban — Sard Studio | Accounting, Bookkeeping &amp; Monthly Reports in Egypt</title>
+<meta name="description" content="Mohamed Shaaban (محمد شعبان) is an accountant in Egypt with 13 years of accounting experience, working under the business name Sard Studio: bookkeeping, monthly financial reports, reconciliations and Arabic bank statement conversion to Excel.">
+<meta name="author" content="Mohamed Shaaban">
+<meta property="og:title" content="Mohamed Shaaban — Sard Studio | Accountant in Egypt">
+<meta property="og:description" content="Accounting, bookkeeping and monthly financial reporting. Mohamed Shaaban, Sard Studio, Egypt.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2d3a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23e8c07d' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0f2d3a;
+    --ink-soft:#3d5a66;
+    --line:#dfe5e7;
+    --paper:#ffffff;
+    --wash:#f5f8f8;
+    --gold:#a97d33;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,"Noto Sans Arabic","Tahoma",sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 22px}
+  header.top{
+    background:var(--ink);
+    color:#fff;
+    padding:44px 0 40px;
+  }
+  .kicker{
+    font-size:12.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#e8c07d;
+    margin:0 0 14px;
+    font-weight:600;
+  }
+  h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:34px;
+    line-height:1.2;
+    margin:0 0 6px;
+    letter-spacing:-.01em;
+  }
+  .name-ar{
+    font-size:21px;
+    margin:0 0 18px;
+    color:#cfe0e6;
+    font-family:"Segoe UI","Tahoma",Arial,sans-serif;
+  }
+  .role{
+    font-size:18px;
+    margin:0 0 4px;
+    color:#ffffff;
+  }
+  .role span{color:#9fc0ca}
+  .lede{
+    margin:18px 0 0;
+    font-size:16.5px;
+    color:#cfe0e6;
+    max-width:60ch;
+  }
+  section{padding:38px 0}
+  section.alt{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:15px;
+    letter-spacing:.13em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0 0 16px;
+  }
+  h3{font-size:17.5px;margin:0 0 4px;font-weight:600}
+  p{margin:0 0 14px}
+  p:last-child{margin-bottom:0}
+  ul.services{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+  ul.services li{border-left:2px solid var(--gold);padding-left:16px}
+  ul.services li p{margin:0;color:var(--ink-soft);font-size:16px}
+  dl.details{margin:0;display:grid;grid-template-columns:1fr;gap:0}
+  dl.details div{
+    display:flex;
+    flex-wrap:wrap;
+    gap:4px 16px;
+    padding:11px 0;
+    border-bottom:1px solid var(--line);
+  }
+  dl.details div:last-child{border-bottom:0}
+  dl.details dt{
+    flex:0 0 168px;
+    color:var(--ink-soft);
+    font-size:14.5px;
+    letter-spacing:.02em;
+    text-transform:uppercase;
+  }
+  dl.details dd{margin:0;font-weight:600;font-size:16.5px;word-break:break-word}
+  a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:3px}
+  .contact p{font-size:17.5px;margin:0 0 10px}
+  .contact .label{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+  .contact strong{font-weight:600;font-size:19px}
+  .ar{direction:rtl;text-align:right;font-family:"Segoe UI","Tahoma",Arial,sans-serif}
+  .ar h2{letter-spacing:0;text-transform:none;font-size:20px;font-family:inherit;font-weight:600;color:var(--ink)}
+  .ar .sub{color:var(--ink-soft);font-size:15px;margin-bottom:20px}
+  .ar ul.services li{border-left:0;border-right:2px solid var(--gold);padding-left:0;padding-right:16px}
+  .ar dl.details dt{flex-basis:150px;text-transform:none;font-size:15px;letter-spacing:0}
+  .ar dl.details dd{font-weight:600;direction:ltr;text-align:right}
+  .ar dl.details dd.name{direction:rtl}
+  footer{
+    background:var(--ink);
+    color:#cfe0e6;
+    padding:30px 0 34px;
+    font-size:15px;
+  }
+  footer .fname{color:#fff;font-weight:600;font-size:16.5px;margin:0 0 8px}
+  footer .frow{margin:0 0 6px}
+  footer a{color:#fff;text-decoration-color:#e8c07d}
+  footer .fine{margin-top:16px;color:#9fb6bf;font-size:13px}
+  .note{
+    margin:0;
+    font-size:15px;
+    color:var(--ink-soft);
+    border:1px solid var(--line);
+    background:#fff;
+    padding:14px 16px;
+    border-radius:4px;
+  }
+  @media (min-width:640px){
+    h1{font-size:42px}
+    .name-ar{font-size:24px}
+    ul.services{grid-template-columns:1fr 1fr;gap:20px 28px}
+  }
+</style>
+</head>
+<body>
 
- 
- 
- 
- 
- Mohamed Shaaban — Sard Studio | Accounting, Bookkeeping & Monthly Reports in Egypt 
- 
- 
- 
- 
- 
- 
- 
- :root{
- --ink:#0f2d3a;
- --ink-soft:#3d5a66;
- --line:#dfe5e7;
- --paper:#ffffff;
- --wash:#f5f8f8;
- --gold:#a97d33;
- }
- *{box-sizing:border-box}
- html{-webkit-text-size-adjust:100%}
- body{
- margin:0;
- background:var(--paper);
- color:var(--ink);
- font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,"Noto Sans Arabic","Tahoma",sans-serif;
- font-size:17px;
- line-height:1.65;
- -webkit-font-smoothing:antialiased;
- }
- .wrap{max-width:820px;margin:0 auto;padding:0 22px}
- header.top{
- background:var(--ink);
- color:#fff;
- padding:44px 0 40px;
- }
- .kicker{
- font-size:12.5px;
- letter-spacing:.14em;
- text-transform:uppercase;
- color:#e8c07d;
- margin:0 0 14px;
- font-weight:600;
- }
- h1{
- font-family:Georgia,"Times New Roman",serif;
- font-weight:400;
- font-size:34px;
- line-height:1.2;
- margin:0 0 6px;
- letter-spacing:-.01em;
- }
- .name-ar{
- font-size:21px;
- margin:0 0 18px;
- color:#cfe0e6;
- font-family:"Segoe UI","Tahoma",Arial,sans-serif;
- }
- .role{
- font-size:18px;
- margin:0 0 4px;
- color:#ffffff;
- }
- .role span{color:#9fc0ca}
- .lede{
- margin:18px 0 0;
- font-size:16.5px;
- color:#cfe0e6;
- max-width:60ch;
- }
- section{padding:38px 0}
- section.alt{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
- h2{
- font-family:Georgia,"Times New Roman",serif;
- font-weight:400;
- font-size:15px;
- letter-spacing:.13em;
- text-transform:uppercase;
- color:var(--gold);
- margin:0 0 16px;
- }
- h3{font-size:17.5px;margin:0 0 4px;font-weight:600}
- p{margin:0 0 14px}
- p:last-child{margin-bottom:0}
- ul.services{list-style:none;margin:0;padding:0;display:grid;gap:18px}
- ul.services li{border-left:2px solid var(--gold);padding-left:16px}
- ul.services li p{margin:0;color:var(--ink-soft);font-size:16px}
- dl.details{margin:0;display:grid;grid-template-columns:1fr;gap:0}
- dl.details div{
- display:flex;
- flex-wrap:wrap;
- gap:4px 16px;
- padding:11px 0;
- border-bottom:1px solid var(--line);
- }
- dl.details div:last-child{border-bottom:0}
- dl.details dt{
- flex:0 0 168px;
- color:var(--ink-soft);
- font-size:14.5px;
- letter-spacing:.02em;
- text-transform:uppercase;
- }
- dl.details dd{margin:0;font-weight:600;font-size:16.5px;word-break:break-word}
- a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:3px}
- .contact p{font-size:17.5px;margin:0 0 10px}
- .contact .label{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
- .contact strong{font-weight:600;font-size:19px}
- .ar{direction:rtl;text-align:right;font-family:"Segoe UI","Tahoma",Arial,sans-serif}
- .ar h2{letter-spacing:0;text-transform:none;font-size:20px;font-family:inherit;font-weight:600;color:var(--ink)}
- .ar .sub{color:var(--ink-soft);font-size:15px;margin-bottom:20px}
- .ar ul.services li{border-left:0;border-right:2px solid var(--gold);padding-left:0;padding-right:16px}
- .ar dl.details dt{flex-basis:150px;text-transform:none;font-size:15px;letter-spacing:0}
- .ar dl.details dd{font-weight:600;direction:ltr;text-align:right}
- .ar dl.details dd.name{direction:rtl}
- footer{
- background:var(--ink);
- color:#cfe0e6;
- padding:30px 0 34px;
- font-size:15px;
- }
- footer .fname{color:#fff;font-weight:600;font-size:16.5px;margin:0 0 8px}
- footer .frow{margin:0 0 6px}
- footer a{color:#fff;text-decoration-color:#e8c07d}
- footer .fine{margin-top:16px;color:#9fb6bf;font-size:13px}
- .note{
- margin:0;
- font-size:15px;
- color:var(--ink-soft);
- border:1px solid var(--line);
- background:#fff;
- padding:14px 16px;
- border-radius:4px;
- }
- @media (min-width:640px){
- h1{font-size:42px}
- .name-ar{font-size:24px}
- ul.services{grid-template-columns:1fr 1fr;gap:20px 28px}
- }
- 
- 
- 
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Sard Studio · Egypt</p>
+    <h1>Mohamed Shaaban</h1>
+    <p class="name-ar">محمد شعبان</p>
+    <p class="role">Accountant <span>·</span> Sard Studio <span>·</span> Bookkeeping &amp; monthly financial reporting</p>
+    <p class="lede">I am an accountant based in Egypt with 13 years of accounting experience. Under the business name Sard Studio I keep books for small businesses and produce their monthly financial reports.</p>
+  </div>
+</header>
 
- 
- 
- Sard Studio · Egypt 
- Mohamed Shaaban 
- محمد شعبان 
- Accountant · Sard Studio · Bookkeeping & monthly financial reporting 
- I am an accountant based in Egypt with 13 years of accounting experience. Under the business name Sard Studio I keep books for small businesses and produce their monthly financial reports. 
- 
- 
+<section>
+  <div class="wrap">
+    <h2>About</h2>
+    <p>My name is Mohamed Shaaban. I work as an independent accountant in Egypt under the business name <strong>Sard Studio</strong> (سرد ستوديو). My work is the day-to-day accounting a business needs to stay current: recording transactions, keeping the ledger and trial balance in order, reconciling bank accounts, and closing each month with a clear set of reports.</p>
+    <p>A large part of my work is with accounting and audit offices, where I take on the tasks that take the most time. That includes converting Arabic-language bank statement PDFs into clean Excel files with the totals checked, and building recurring reports in Excel and Power Query so the same work does not have to be repeated by hand every month.</p>
+    <p>I hold a B.A. in Commerce from Mansoura University (2009) and have worked in accounting since then. I work in Arabic and English.</p>
+  </div>
+</section>
 
- 
- 
- About 
- My name is Mohamed Shaaban. I work as an independent accountant in Egypt under the business name Sard Studio (سرد ستوديو). My work is the day-to-day accounting a business needs to stay current: recording transactions, keeping the ledger and trial balance in order, reconciling bank accounts, and closing each month with a clear set of reports. 
- A large part of my work is with accounting and audit offices, where I take on the tasks that take the most time. That includes converting Arabic-language bank statement PDFs into clean Excel files with the totals checked, and building recurring reports in Excel and Power Query so the same work does not have to be repeated by hand every month. 
- I hold a B.A. in Commerce from Mansoura University (2009) and have worked in accounting since then. I work in Arabic and English. 
- 
- 
+<section class="alt">
+  <div class="wrap">
+    <h2>Services</h2>
+    <ul class="services">
+      <li>
+        <h3>Bookkeeping</h3>
+        <p>Recording sales, purchases, expenses and payments; keeping the ledger, trial balance and accounts up to date.</p>
+      </li>
+      <li>
+        <h3>Monthly financial reports</h3>
+        <p>Profit and loss, balance sheet and cash flow prepared at the end of each month, with the figures explained.</p>
+      </li>
+      <li>
+        <h3>Bank and ledger reconciliation</h3>
+        <p>Matching bank accounts against the books, and converting Arabic bank statement PDFs into Excel with totals checked.</p>
+      </li>
+      <li>
+        <h3>Year-end closing support</h3>
+        <p>Preparing accounts and schedules for the year-end close and for the accountant or auditor who signs them.</p>
+      </li>
+      <li>
+        <h3>Odoo accounting setup</h3>
+        <p>Setting up or cleaning up Odoo accounting: chart of accounts, opening balances, journals and reports.</p>
+      </li>
+      <li>
+        <h3>Excel and Power Query automation</h3>
+        <p>Turning recurring reports into templates that refresh from the source data instead of being rebuilt each month.</p>
+      </li>
+    </ul>
+  </div>
+</section>
 
- 
- 
- Services 
- 
- 
- Bookkeeping 
- Recording sales, purchases, expenses and payments; keeping the ledger, trial balance and accounts up to date. 
- 
- 
- Monthly financial reports 
- Profit and loss, balance sheet and cash flow prepared at the end of each month, with the figures explained. 
- 
- 
- Bank and ledger reconciliation 
- Matching bank accounts against the books, and converting Arabic bank statement PDFs into Excel with totals checked. 
- 
- 
- Year-end closing support 
- Preparing accounts and schedules for the year-end close and for the accountant or auditor who signs them. 
- 
- 
- Odoo accounting setup 
- Setting up or cleaning up Odoo accounting: chart of accounts, opening balances, journals and reports. 
- 
- 
- Excel and Power Query automation 
- Turning recurring reports into templates that refresh from the source data instead of being rebuilt each month. 
- 
- 
- 
- 
+<section>
+  <div class="wrap">
+    <h2>Business details</h2>
+    <dl class="details">
+      <div><dt>Business name</dt><dd>Sard Studio — سرد ستوديو</dd></div>
+      <div><dt>Owner</dt><dd>Mohamed Shaaban — محمد شعبان</dd></div>
+      <div><dt>Activity</dt><dd>Accounting services, bookkeeping and monthly financial reports</dd></div>
+      <div><dt>Experience</dt><dd>13 years in accounting</dd></div>
+      <div><dt>Education</dt><dd>B.A. Commerce, Mansoura University, 2009</dd></div>
+      <div><dt>Languages</dt><dd>Arabic, English</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:moshaaban098@gmail.com">moshaaban098@gmail.com</a></dd></div>
+      <div><dt>Mobile</dt><dd><a href="tel:+201553489853">+20 155 348 9853</a></dd></div>
+      <div><dt>Location</dt><dd>Dakahlia, Egypt</dd></div>
+    </dl>
+  </div>
+</section>
 
- 
- 
- Business details 
- 
- Business name Sard Studio — سرد ستوديو 
- Owner Mohamed Shaaban — محمد شعبان 
- Activity Accounting services, bookkeeping and monthly financial reports 
- Experience 13 years in accounting 
- Education B.A. Commerce, Mansoura University, 2009 
- Languages Arabic, English 
- Email moshaaban098@gmail.com 
- Mobile +20 155 348 9853 
- Location Dakahlia, Egypt 
- 
- 
- 
+<section class="alt">
+  <div class="wrap contact">
+    <h2>Contact</h2>
+    <p><span class="label">Email</span><strong>moshaaban098@gmail.com</strong></p>
+    <p><span class="label">Mobile / WhatsApp</span><strong>+20 155 348 9853</strong></p>
+    <p><span class="label">Country</span><strong>Egypt</strong></p>
+    <p class="note" style="margin-top:18px">This page is the business page of Mohamed Shaaban, accountant, trading as Sard Studio in Egypt. Messages in Arabic or English are both welcome.</p>
+  </div>
+</section>
 
- 
- 
- Contact 
- Email moshaaban098@gmail.com 
- Mobile / WhatsApp +20 155 348 9853 
- Country Egypt 
- This page is the business page of Mohamed Shaaban, accountant, trading as Sard Studio in Egypt. Messages in Arabic or English are both welcome. 
- 
- 
+<section class="ar">
+  <div class="wrap">
+    <h2>نبذة بالعربية</h2>
+    <p class="sub">سرد ستوديو — خدمات محاسبية ومسك دفاتر وتقارير شهرية</p>
+    <p>أنا محمد شعبان، محاسب في مصر، وأعمل تحت اسم <strong>سرد ستوديو</strong>. لدي ١٣ سنة خبرة في المحاسبة. أمسك دفاتر الشركات الصغيرة وأُعِدّ لها التقارير المالية الشهرية، وأعمل كذلك مع مكاتب المحاسبة والمراجعة في الأعمال التي تستهلك أكبر وقت: تحويل كشوف الحسابات البنكية العربية من PDF إلى Excel مع مراجعة الإجماليات، وبناء التقارير المتكررة على Excel وPower Query، وإعداد أو تنظيم محاسبة Odoo.</p>
+    <ul class="services" style="margin-top:22px">
+      <li><h3>مسك الدفاتر</h3><p>تسجيل المبيعات والمشتريات والمصروفات والمدفوعات، وإبقاء الدفاتر وميزان المراجعة محدَّثين.</p></li>
+      <li><h3>التقارير المالية الشهرية</h3><p>قائمة الأرباح والخسائر والميزانية والتدفقات النقدية في نهاية كل شهر، مع شرح الأرقام.</p></li>
+      <li><h3>المطابقات البنكية</h3><p>مطابقة الحسابات البنكية مع الدفاتر، وتحويل كشوف الحسابات العربية إلى Excel مع مراجعة الإجماليات.</p></li>
+      <li><h3>الإقفال السنوي</h3><p>تجهيز الحسابات والجداول للإقفال السنوي وللمحاسب أو المراجع الذي يعتمدها.</p></li>
+      <li><h3>إعداد Odoo المحاسبي</h3><p>إعداد أو تنظيم محاسبة Odoo: دليل الحسابات، الأرصدة الافتتاحية، اليوميات والتقارير.</p></li>
+      <li><h3>أتمتة Excel وPower Query</h3><p>تحويل التقارير المتكررة إلى قوالب تتحدث من بيانات المصدر بدل إعادة بنائها كل شهر.</p></li>
+    </ul>
+    <dl class="details" style="margin-top:26px">
+      <div><dt>اسم النشاط</dt><dd class="name">سرد ستوديو — Sard Studio</dd></div>
+      <div><dt>صاحب النشاط</dt><dd class="name">محمد شعبان — Mohamed Shaaban</dd></div>
+      <div><dt>النشاط</dt><dd class="name">خدمات محاسبية ومسك دفاتر وتقارير شهرية</dd></div>
+      <div><dt>الخبرة</dt><dd class="name">١٣ سنة خبرة في المحاسبة</dd></div>
+      <div><dt>الإيميل</dt><dd><a href="mailto:moshaaban098@gmail.com">moshaaban098@gmail.com</a></dd></div>
+      <div><dt>الموبايل</dt><dd><a href="tel:+201553489853">+20 155 348 9853</a></dd></div>
+      <div><dt>البلد</dt><dd class="name">مصر — Dakahlia, Egypt</dd></div>
+    </dl>
+  </div>
+</section>
 
- 
- 
- نبذة بالعربية 
- سرد ستوديو — خدمات محاسبية ومسك دفاتر وتقارير شهرية 
- أنا محمد شعبان، محاسب في مصر، وأعمل تحت اسم سرد ستوديو. لدي ١٣ سنة خبرة في المحاسبة. أمسك دفاتر الشركات الصغيرة وأُعِدّ لها التقارير المالية الشهرية، وأعمل كذلك مع مكاتب المحاسبة والمراجعة في الأعمال التي تستهلك أكبر وقت: تحويل كشوف الحسابات البنكية العربية من PDF إلى Excel مع مراجعة الإجماليات، وبناء التقارير المتكررة على Excel وPower Query، وإعداد أو تنظيم محاسبة Odoo. 
- 
- مسك الدفاتر تسجيل المبيعات والمشتريات والمصروفات والمدفوعات، وإبقاء الدفاتر وميزان المراجعة محدَّثين. 
- التقارير المالية الشهرية قائمة الأرباح والخسائر والميزانية والتدفقات النقدية في نهاية كل شهر، مع شرح الأرقام. 
- المطابقات البنكية مطابقة الحسابات البنكية مع الدفاتر، وتحويل كشوف الحسابات العربية إلى Excel مع مراجعة الإجماليات. 
- الإقفال السنوي تجهيز الحسابات والجداول للإقفال السنوي وللمحاسب أو المراجع الذي يعتمدها. 
- إعداد Odoo المحاسبي إعداد أو تنظيم محاسبة Odoo: دليل الحسابات، الأرصدة الافتتاحية، اليوميات والتقارير. 
- أتمتة Excel وPower Query تحويل التقارير المتكررة إلى قوالب تتحدث من بيانات المصدر بدل إعادة بنائها كل شهر. 
- 
- 
- اسم النشاط سرد ستوديو — Sard Studio 
- صاحب النشاط محمد شعبان — Mohamed Shaaban 
- النشاط خدمات محاسبية ومسك دفاتر وتقارير شهرية 
- الخبرة ١٣ سنة خبرة في المحاسبة 
- الإيميل moshaaban098@gmail.com 
- الموبايل +20 155 348 9853 
- البلد مصر — Dakahlia, Egypt 
- 
- 
- 
+<footer>
+  <div class="wrap">
+    <p class="fname">Mohamed Shaaban — Sard Studio · محمد شعبان</p>
+    <p class="frow">Accounting, bookkeeping and monthly financial reports · خدمات محاسبية ومسك دفاتر وتقارير شهرية</p>
+    <p class="frow">Email: <a href="mailto:moshaaban098@gmail.com">moshaaban098@gmail.com</a></p>
+    <p class="frow">Mobile: <a href="tel:+201553489853">+20 155 348 9853</a></p>
+    <p class="frow">Egypt · مصر</p>
+    <p class="fine">© 2026 Mohamed Shaaban — Sard Studio. All rights reserved.</p>
+    <p class="frow"><a href="/business.html">Business details · تفاصيل النشاط</a></p>
+  </div>
+</footer>
 
- 
- 
- Mohamed Shaaban — Sard Studio · محمد شعبان 
- Accounting, bookkeeping and monthly financial reports · خدمات محاسبية ومسك دفاتر وتقارير شهرية 
- Email: moshaaban098@gmail.com 
- Mobile: +20 155 348 9853 
- Egypt · مصر 
- © 2026 Mohamed Shaaban — Sard Studio. All rights reserved.
-<p style="text-align:center;font-size:14px;margin:18px 0;"><a href="/business.html">Business details — Mohamed Shaaban, Sard Studio (الاسم والعنوان والتليفون والإيميل)</a></p>
- 
- 
- 
-
- 
- 
+</body>
+</html>
