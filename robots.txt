@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sardstudio-eg.github.io/kashf-ar/sitemap.xml
